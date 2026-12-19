@@ -1,0 +1,4 @@
+model,MSE,RMSE,MAE,R2,fit_seconds
+Random Forest Regressor,0.3895,0.6241,0.4037,0.2161,4.83
+Linear Regression,0.3966,0.6298,0.4494,0.2017,0.04
+Decision Tree Regressor,0.4001,0.6325,0.4071,0.1947,0.09

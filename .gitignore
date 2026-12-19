@@ -1,0 +1,23 @@
+# --- data: never commit raw datasets (size + license + privacy) ---
+data/raw/*
+!data/raw/.gitkeep
+
+# --- trained models: rebuilt by train_prediabetes.py ---
+artifacts/models/*.joblib
+
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# --- Node / Vite ---
+web/node_modules/
+web/dist/
+
+# --- secrets + OS junk ---
+.env
+kaggle.json
+.DS_Store
+Thumbs.db

@@ -1,0 +1,1443 @@
+{
+  "disclaimer": "Educational screening project. Not a medical diagnosis.",
+  "data_source": "synthetic_demo",
+  "synthetic": true,
+  "rows_raw": 60000,
+  "missing_values": {
+    "Diabetes_012": 0,
+    "HighBP": 0,
+    "HighChol": 0,
+    "CholCheck": 0,
+    "BMI": 0,
+    "Smoker": 0,
+    "Stroke": 0,
+    "HeartDiseaseorAttack": 0,
+    "PhysActivity": 0,
+    "Fruits": 0,
+    "Veggies": 0,
+    "HvyAlcoholConsump": 0,
+    "AnyHealthcare": 0,
+    "NoDocbcCost": 0,
+    "GenHlth": 0,
+    "MentHlth": 0,
+    "PhysHlth": 0,
+    "DiffWalk": 0,
+    "Sex": 0,
+    "Age": 0,
+    "Education": 0,
+    "Income": 0
+  },
+  "duplicates_dropped": 949,
+  "rows_clean": 59051,
+  "summary_stats": [
+    {
+      "feature": "Diabetes_012",
+      "count": 59051.0,
+      "mean": 0.312,
+      "std": 0.705,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 2.0,
+      "skew": 1.895,
+      "kurtosis": 1.704
+    },
+    {
+      "feature": "HighBP",
+      "count": 59051.0,
+      "mean": 0.325,
+      "std": 0.468,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "skew": 0.749,
+      "kurtosis": -1.439
+    },
+    {
+      "feature": "HighChol",
+      "count": 59051.0,
+      "mean": 0.398,
+      "std": 0.49,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "skew": 0.415,
+      "kurtosis": -1.828
+    },
+    {
+      "feature": "CholCheck",
+      "count": 59051.0,
+      "mean": 0.976,
+      "std": 0.153,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "skew": -6.23,
+      "kurtosis": 36.819
+    },
+    {
+      "feature": "BMI",
+      "count": 59051.0,
+      "mean": 28.747,
+      "std": 6.318,
+      "min": 13.0,
+      "25%": 24.0,
+      "50%": 28.0,
+      "75%": 32.0,
+      "max": 98.0,
+      "skew": 1.77,
+      "kurtosis": 11.545
+    },
+    {
+      "feature": "Smoker",
+      "count": 59051.0,
+      "mean": 0.398,
+      "std": 0.49,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "skew": 0.416,
+      "kurtosis": -1.827
+    },
+    {
+      "feature": "Stroke",
+      "count": 59051.0,
+      "mean": 0.05,
+      "std": 0.217,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 1.0,
+      "skew": 4.144,
+      "kurtosis": 15.173
+    },
+    {
+      "feature": "HeartDiseaseorAttack",
+      "count": 59051.0,
+      "mean": 0.163,
+      "std": 0.369,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 1.0,
+      "skew": 1.828,
+      "kurtosis": 1.342
+    },
+    {
+      "feature": "PhysActivity",
+      "count": 59051.0,
+      "mean": 0.799,
+      "std": 0.401,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "skew": -1.491,
+      "kurtosis": 0.222
+    },
+    {
+      "feature": "Fruits",
+      "count": 59051.0,
+      "mean": 0.661,
+      "std": 0.473,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "skew": -0.682,
+      "kurtosis": -1.535
+    },
+    {
+      "feature": "Veggies",
+      "count": 59051.0,
+      "mean": 0.848,
+      "std": 0.359,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "skew": -1.944,
+      "kurtosis": 1.777
+    },
+    {
+      "feature": "HvyAlcoholConsump",
+      "count": 59051.0,
+      "mean": 0.043,
+      "std": 0.203,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 1.0,
+      "skew": 4.513,
+      "kurtosis": 18.368
+    },
+    {
+      "feature": "AnyHealthcare",
+      "count": 59051.0,
+      "mean": 0.94,
+      "std": 0.238,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "skew": -3.702,
+      "kurtosis": 11.708
+    },
+    {
+      "feature": "NoDocbcCost",
+      "count": 59051.0,
+      "mean": 0.094,
+      "std": 0.292,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 1.0,
+      "skew": 2.775,
+      "kurtosis": 5.699
+    },
+    {
+      "feature": "GenHlth",
+      "count": 59051.0,
+      "mean": 2.093,
+      "std": 0.964,
+      "min": 1.0,
+      "25%": 1.0,
+      "50%": 2.0,
+      "75%": 3.0,
+      "max": 5.0,
+      "skew": 0.596,
+      "kurtosis": -0.246
+    },
+    {
+      "feature": "MentHlth",
+      "count": 59051.0,
+      "mean": 3.383,
+      "std": 7.56,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 30.0,
+      "skew": 2.19,
+      "kurtosis": 3.5
+    },
+    {
+      "feature": "PhysHlth",
+      "count": 59051.0,
+      "mean": 3.046,
+      "std": 7.25,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 30.0,
+      "skew": 2.372,
+      "kurtosis": 4.382
+    },
+    {
+      "feature": "DiffWalk",
+      "count": 59051.0,
+      "mean": 0.097,
+      "std": 0.296,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 1.0,
+      "skew": 2.723,
+      "kurtosis": 5.417
+    },
+    {
+      "feature": "Sex",
+      "count": 59051.0,
+      "mean": 0.441,
+      "std": 0.497,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "skew": 0.236,
+      "kurtosis": -1.944
+    },
+    {
+      "feature": "Age",
+      "count": 59051.0,
+      "mean": 8.066,
+      "std": 3.056,
+      "min": 1.0,
+      "25%": 6.0,
+      "50%": 8.0,
+      "75%": 10.0,
+      "max": 13.0,
+      "skew": -0.373,
+      "kurtosis": -0.574
+    },
+    {
+      "feature": "Education",
+      "count": 59051.0,
+      "mean": 5.04,
+      "std": 0.992,
+      "min": 1.0,
+      "25%": 4.0,
+      "50%": 5.0,
+      "75%": 6.0,
+      "max": 6.0,
+      "skew": -0.783,
+      "kurtosis": 0.094
+    },
+    {
+      "feature": "Income",
+      "count": 59051.0,
+      "mean": 5.313,
+      "std": 1.792,
+      "min": 1.0,
+      "25%": 4.0,
+      "50%": 5.0,
+      "75%": 7.0,
+      "max": 8.0,
+      "skew": -0.285,
+      "kurtosis": -0.599
+    }
+  ],
+  "class_counts": {
+    "Normal": 48977,
+    "Prediabetes": 1741,
+    "Diabetes": 8333
+  },
+  "class_prior": {
+    "Normal": 0.8294,
+    "Prediabetes": 0.0295,
+    "Diabetes": 0.1411
+  },
+  "probability": {
+    "P(Diabetes)": 0.1411,
+    "P(HighBP)": 0.3247,
+    "P(HighBP|Diabetes)": 0.6479,
+    "P(Diabetes|HighBP) via Bayes": 0.2816,
+    "P(Diabetes|HighBP) direct count": 0.2816,
+    "conditional_by_feature": {
+      "HighBP": {
+        "HighBP=0": {
+          "Normal": 0.9026,
+          "Prediabetes": 0.0238,
+          "Diabetes": 0.0736
+        },
+        "HighBP=1": {
+          "Normal": 0.6771,
+          "Prediabetes": 0.0413,
+          "Diabetes": 0.2816
+        }
+      },
+      "HighChol": {
+        "HighChol=0": {
+          "Normal": 0.8906,
+          "Prediabetes": 0.0241,
+          "Diabetes": 0.0853
+        },
+        "HighChol=1": {
+          "Normal": 0.7371,
+          "Prediabetes": 0.0376,
+          "Diabetes": 0.2254
+        }
+      },
+      "DiffWalk": {
+        "DiffWalk=0": {
+          "Normal": 0.8475,
+          "Prediabetes": 0.0287,
+          "Diabetes": 0.1238
+        },
+        "DiffWalk=1": {
+          "Normal": 0.6613,
+          "Prediabetes": 0.0367,
+          "Diabetes": 0.302
+        }
+      },
+      "PhysActivity": {
+        "PhysActivity=0": {
+          "Normal": 0.7601,
+          "Prediabetes": 0.0349,
+          "Diabetes": 0.2049
+        },
+        "PhysActivity=1": {
+          "Normal": 0.8469,
+          "Prediabetes": 0.0281,
+          "Diabetes": 0.125
+        }
+      },
+      "Smoker": {
+        "Smoker=0": {
+          "Normal": 0.8364,
+          "Prediabetes": 0.0292,
+          "Diabetes": 0.1343
+        },
+        "Smoker=1": {
+          "Normal": 0.8188,
+          "Prediabetes": 0.0299,
+          "Diabetes": 0.1513
+        }
+      }
+    }
+  },
+  "outliers": {
+    "BMI": {
+      "iqr_low": 12.0,
+      "iqr_high": 44.0,
+      "iqr_outliers": 774,
+      "z_gt_3": 417
+    },
+    "MentHlth": {
+      "iqr_low": 0.0,
+      "iqr_high": 0.0,
+      "iqr_outliers": 12960,
+      "z_gt_3": 1718
+    },
+    "PhysHlth": {
+      "iqr_low": 0.0,
+      "iqr_high": 0.0,
+      "iqr_outliers": 11643,
+      "z_gt_3": 2293
+    }
+  },
+  "bmi_modelling_clip": [
+    12,
+    60
+  ],
+  "target_correlation": {
+    "GenHlth": 0.2962,
+    "HighBP": 0.2881,
+    "Age": 0.2713,
+    "BMI": 0.2612,
+    "HighChol": 0.2039,
+    "HeartDiseaseorAttack": 0.1984,
+    "DiffWalk": 0.153,
+    "PhysHlth": 0.0736,
+    "Stroke": 0.0592,
+    "CholCheck": 0.0431,
+    "Sex": 0.0277,
+    "Smoker": 0.024,
+    "MentHlth": 0.0211,
+    "NoDocbcCost": 0.0088,
+    "Veggies": -0.0036,
+    "AnyHealthcare": -0.0082,
+    "Fruits": -0.0099,
+    "Education": -0.0116,
+    "HvyAlcoholConsump": -0.0406,
+    "Income": -0.0629,
+    "PhysActivity": -0.0948
+  },
+  "split": {
+    "train": 47240,
+    "test": 11811,
+    "stratified": true,
+    "test_size": 0.2
+  },
+  "features": [
+    "HighBP",
+    "HighChol",
+    "CholCheck",
+    "BMI",
+    "Smoker",
+    "Stroke",
+    "HeartDiseaseorAttack",
+    "PhysActivity",
+    "Fruits",
+    "Veggies",
+    "HvyAlcoholConsump",
+    "AnyHealthcare",
+    "NoDocbcCost",
+    "GenHlth",
+    "MentHlth",
+    "PhysHlth",
+    "DiffWalk",
+    "Sex",
+    "Age",
+    "Education",
+    "Income",
+    "BMI_cat",
+    "CardioRisk",
+    "LifestyleScore",
+    "HealthBurden"
+  ],
+  "imbalance_strategy": [
+    "stratified split",
+    "class_weight='balanced' (LR, SVM, DT, RF)",
+    "random undersampling for KNN/SVM training",
+    "model selection by macro-F1, not accuracy",
+    "prediabetes recall reported separately"
+  ],
+  "linear_regression_coefficients": {
+    "BMI": 0.1534,
+    "Age": 0.1002,
+    "GenHlth": 0.0974,
+    "HighBP": 0.066,
+    "CardioRisk": 0.0567,
+    "BMI_cat": -0.0454,
+    "DiffWalk": 0.0344,
+    "HeartDiseaseorAttack": 0.0301,
+    "HighChol": 0.03,
+    "HvyAlcoholConsump": -0.027,
+    "Income": -0.0221,
+    "Sex": 0.0219,
+    "CholCheck": 0.0164,
+    "PhysActivity": -0.0162,
+    "Stroke": -0.0114,
+    "PhysHlth": 0.003,
+    "MentHlth": -0.0017,
+    "Smoker": -0.0013,
+    "AnyHealthcare": 0.0013,
+    "LifestyleScore": -0.0013,
+    "Fruits": -0.0012,
+    "Veggies": -0.0008,
+    "HealthBurden": 0.0008,
+    "NoDocbcCost": -0.0006,
+    "Education": 0.0001
+  },
+  "svm_kernel_comparison": {
+    "linear": {
+      "f1_macro": 0.4341171897343563,
+      "accuracy": 0.6420286173905682,
+      "n_support_vectors": 5374,
+      "fit_seconds": 9.75
+    },
+    "rbf": {
+      "f1_macro": 0.42855307855139113,
+      "accuracy": 0.6305139276945221,
+      "n_support_vectors": 5514,
+      "fit_seconds": 6.32
+    }
+  },
+  "knn_selection": {
+    "k_grid": [
+      3,
+      5,
+      9,
+      15,
+      25,
+      41
+    ],
+    "val_f1_macro": {
+      "euclidean": [
+        0.4486,
+        0.4636,
+        0.4574,
+        0.4533,
+        0.4594,
+        0.4595
+      ],
+      "manhattan": [
+        0.4445,
+        0.4489,
+        0.4545,
+        0.4552,
+        0.4608,
+        0.4603
+      ]
+    },
+    "best_k": 5,
+    "best_metric": "euclidean"
+  },
+  "decision_tree_depth_curve": {
+    "depth": [
+      2,
+      3,
+      4,
+      6,
+      8,
+      10,
+      14,
+      20
+    ],
+    "gini": [
+      0.4192,
+      0.4302,
+      0.4178,
+      0.4004,
+      0.4013,
+      0.3848,
+      0.3858,
+      0.3933
+    ],
+    "entropy": [
+      0.4192,
+      0.4033,
+      0.4211,
+      0.4058,
+      0.3959,
+      0.4039,
+      0.3895,
+      0.3996
+    ],
+    "train_gini": [
+      0.4184,
+      0.429,
+      0.4205,
+      0.413,
+      0.4267,
+      0.4433,
+      0.5443,
+      0.7522
+    ]
+  },
+  "random_forest_oob_accuracy": 0.7658,
+  "feature_importance": [
+    {
+      "feature": "Age",
+      "importance": 0.1296
+    },
+    {
+      "feature": "BMI",
+      "importance": 0.1253
+    },
+    {
+      "feature": "Income",
+      "importance": 0.0799
+    },
+    {
+      "feature": "GenHlth",
+      "importance": 0.076
+    },
+    {
+      "feature": "CardioRisk",
+      "importance": 0.0651
+    },
+    {
+      "feature": "HealthBurden",
+      "importance": 0.0644
+    },
+    {
+      "feature": "Education",
+      "importance": 0.0487
+    },
+    {
+      "feature": "HighBP",
+      "importance": 0.0444
+    },
+    {
+      "feature": "MentHlth",
+      "importance": 0.0433
+    },
+    {
+      "feature": "LifestyleScore",
+      "importance": 0.0428
+    },
+    {
+      "feature": "PhysHlth",
+      "importance": 0.0411
+    },
+    {
+      "feature": "BMI_cat",
+      "importance": 0.0406
+    },
+    {
+      "feature": "Sex",
+      "importance": 0.0268
+    },
+    {
+      "feature": "HighChol",
+      "importance": 0.0243
+    },
+    {
+      "feature": "Smoker",
+      "importance": 0.0235
+    },
+    {
+      "feature": "Fruits",
+      "importance": 0.0227
+    },
+    {
+      "feature": "PhysActivity",
+      "importance": 0.019
+    },
+    {
+      "feature": "HeartDiseaseorAttack",
+      "importance": 0.0168
+    },
+    {
+      "feature": "DiffWalk",
+      "importance": 0.0158
+    },
+    {
+      "feature": "Veggies",
+      "importance": 0.0151
+    },
+    {
+      "feature": "NoDocbcCost",
+      "importance": 0.0111
+    },
+    {
+      "feature": "AnyHealthcare",
+      "importance": 0.0082
+    },
+    {
+      "feature": "HvyAlcoholConsump",
+      "importance": 0.0071
+    },
+    {
+      "feature": "Stroke",
+      "importance": 0.0063
+    },
+    {
+      "feature": "CholCheck",
+      "importance": 0.0021
+    }
+  ],
+  "model_comparison": [
+    {
+      "model": "Random Forest",
+      "accuracy": 0.7648,
+      "precision_macro": 0.4399,
+      "recall_macro": 0.494,
+      "f1_macro": 0.4496,
+      "f1_weighted": 0.7789,
+      "prediabetes_recall": 0.0144,
+      "roc_auc_ovr": 0.7137,
+      "train_rows": 47240,
+      "fit_seconds": 3.78
+    },
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.6281,
+      "precision_macro": 0.4542,
+      "recall_macro": 0.506,
+      "f1_macro": 0.4347,
+      "f1_weighted": 0.7018,
+      "prediabetes_recall": 0.2443,
+      "roc_auc_ovr": 0.7294,
+      "train_rows": 47240,
+      "fit_seconds": 0.16
+    },
+    {
+      "model": "SVM (linear)",
+      "accuracy": 0.642,
+      "precision_macro": 0.4474,
+      "recall_macro": 0.5002,
+      "f1_macro": 0.4341,
+      "f1_weighted": 0.7086,
+      "prediabetes_recall": 0.1897,
+      "roc_auc_ovr": 0.7312,
+      "train_rows": 6393,
+      "fit_seconds": 9.67
+    },
+    {
+      "model": "Decision Tree (d=3)",
+      "accuracy": 0.6761,
+      "precision_macro": 0.4287,
+      "recall_macro": 0.4913,
+      "f1_macro": 0.4302,
+      "f1_weighted": 0.7229,
+      "prediabetes_recall": 0.1379,
+      "roc_auc_ovr": 0.6956,
+      "train_rows": 47240,
+      "fit_seconds": 0.04
+    },
+    {
+      "model": "KNN (k=5)",
+      "accuracy": 0.6899,
+      "precision_macro": 0.4163,
+      "recall_macro": 0.4643,
+      "f1_macro": 0.4195,
+      "f1_weighted": 0.7289,
+      "prediabetes_recall": 0.0632,
+      "roc_auc_ovr": 0.6559,
+      "train_rows": 9393,
+      "fit_seconds": 0.0
+    },
+    {
+      "model": "Naive Bayes",
+      "accuracy": 0.5993,
+      "precision_macro": 0.4416,
+      "recall_macro": 0.4937,
+      "f1_macro": 0.4163,
+      "f1_weighted": 0.677,
+      "prediabetes_recall": 0.2615,
+      "roc_auc_ovr": 0.7016,
+      "train_rows": 47240,
+      "fit_seconds": 0.01
+    }
+  ],
+  "regression_comparison": [
+    {
+      "model": "Random Forest Regressor",
+      "MSE": 0.3895,
+      "RMSE": 0.6241,
+      "MAE": 0.4037,
+      "R2": 0.2161,
+      "fit_seconds": 4.83
+    },
+    {
+      "model": "Linear Regression",
+      "MSE": 0.3966,
+      "RMSE": 0.6298,
+      "MAE": 0.4494,
+      "R2": 0.2017,
+      "fit_seconds": 0.04
+    },
+    {
+      "model": "Decision Tree Regressor",
+      "MSE": 0.4001,
+      "RMSE": 0.6325,
+      "MAE": 0.4071,
+      "R2": 0.1947,
+      "fit_seconds": 0.09
+    }
+  ],
+  "confusion_matrices": {
+    "Logistic Regression": [
+      [
+        6278,
+        1976,
+        1542
+      ],
+      [
+        134,
+        85,
+        129
+      ],
+      [
+        265,
+        347,
+        1055
+      ]
+    ],
+    "SVM (linear)": [
+      [
+        6425,
+        1669,
+        1702
+      ],
+      [
+        146,
+        66,
+        136
+      ],
+      [
+        287,
+        288,
+        1092
+      ]
+    ],
+    "KNN (k=5)": [
+      [
+        7121,
+        599,
+        2076
+      ],
+      [
+        176,
+        22,
+        150
+      ],
+      [
+        544,
+        118,
+        1005
+      ]
+    ],
+    "Naive Bayes": [
+      [
+        5970,
+        2105,
+        1721
+      ],
+      [
+        126,
+        91,
+        131
+      ],
+      [
+        292,
+        358,
+        1017
+      ]
+    ],
+    "Decision Tree (d=3)": [
+      [
+        6881,
+        787,
+        2128
+      ],
+      [
+        161,
+        48,
+        139
+      ],
+      [
+        427,
+        184,
+        1056
+      ]
+    ],
+    "Random Forest": [
+      [
+        7931,
+        90,
+        1775
+      ],
+      [
+        202,
+        5,
+        141
+      ],
+      [
+        545,
+        25,
+        1097
+      ]
+    ]
+  },
+  "classification_reports": {
+    "Logistic Regression": {
+      "Normal": {
+        "precision": 0.940242623932904,
+        "recall": 0.6408738260514496,
+        "f1-score": 0.7622169610878408,
+        "support": 9796.0
+      },
+      "Prediabetes": {
+        "precision": 0.03529900332225914,
+        "recall": 0.2442528735632184,
+        "f1-score": 0.061683599419448475,
+        "support": 348.0
+      },
+      "Diabetes": {
+        "precision": 0.38701393983859134,
+        "recall": 0.6328734253149371,
+        "f1-score": 0.4803095834281812,
+        "support": 1667.0
+      },
+      "accuracy": 0.6280585894505122,
+      "macro avg": {
+        "precision": 0.45418518903125155,
+        "recall": 0.5060000416432017,
+        "f1-score": 0.43473671464515684,
+        "support": 11811.0
+      },
+      "weighted avg": {
+        "precision": 0.8354968279496915,
+        "recall": 0.6280585894505122,
+        "f1-score": 0.7017881059173002,
+        "support": 11811.0
+      }
+    },
+    "SVM (linear)": {
+      "Normal": {
+        "precision": 0.936862058909303,
+        "recall": 0.6558799510004083,
+        "f1-score": 0.7715864056683079,
+        "support": 9796.0
+      },
+      "Prediabetes": {
+        "precision": 0.03262481463173505,
+        "recall": 0.1896551724137931,
+        "f1-score": 0.05567271193589203,
+        "support": 348.0
+      },
+      "Diabetes": {
+        "precision": 0.3726962457337884,
+        "recall": 0.6550689862027594,
+        "f1-score": 0.4750924515988688,
+        "support": 1667.0
+      },
+      "accuracy": 0.6420286173905682,
+      "macro avg": {
+        "precision": 0.4473943730916088,
+        "recall": 0.5002013698723203,
+        "f1-score": 0.4341171897343563,
+        "support": 11811.0
+      },
+      "weighted avg": {
+        "precision": 0.8305934134455676,
+        "recall": 0.6420286173905682,
+        "f1-score": 0.7086456396999194,
+        "support": 11811.0
+      }
+    },
+    "KNN (k=5)": {
+      "Normal": {
+        "precision": 0.9081749776814182,
+        "recall": 0.7269293589220089,
+        "f1-score": 0.8075069456256733,
+        "support": 9796.0
+      },
+      "Prediabetes": {
+        "precision": 0.029769959404600813,
+        "recall": 0.06321839080459771,
+        "f1-score": 0.040478380864765406,
+        "support": 348.0
+      },
+      "Diabetes": {
+        "precision": 0.3110492107706592,
+        "recall": 0.6028794241151769,
+        "f1-score": 0.41037158023683135,
+        "support": 1667.0
+      },
+      "accuracy": 0.6898653797307595,
+      "macro avg": {
+        "precision": 0.41633138261889274,
+        "recall": 0.46434239128059457,
+        "f1-score": 0.4194523022424233,
+        "support": 11811.0
+      },
+      "weighted avg": {
+        "precision": 0.7980154992460132,
+        "recall": 0.6898653797307595,
+        "f1-score": 0.7288556379768718,
+        "support": 11811.0
+      }
+    },
+    "Naive Bayes": {
+      "Normal": {
+        "precision": 0.9345648090169068,
+        "recall": 0.6094324213964883,
+        "f1-score": 0.7377656945130994,
+        "support": 9796.0
+      },
+      "Prediabetes": {
+        "precision": 0.03563038371182459,
+        "recall": 0.2614942528735632,
+        "f1-score": 0.06271536871123363,
+        "support": 348.0
+      },
+      "Diabetes": {
+        "precision": 0.35447891251307073,
+        "recall": 0.6100779844031193,
+        "f1-score": 0.44841269841269843,
+        "support": 1667.0
+      },
+      "accuracy": 0.5992718652103971,
+      "macro avg": {
+        "precision": 0.4415580350806007,
+        "recall": 0.4936682195577236,
+        "f1-score": 0.41629792054567716,
+        "support": 11811.0
+      },
+      "weighted avg": {
+        "precision": 0.8262054516823827,
+        "recall": 0.5992718652103971,
+        "f1-score": 0.6770368012882736,
+        "support": 11811.0
+      }
+    },
+    "Decision Tree (d=3)": {
+      "Normal": {
+        "precision": 0.9212746016869728,
+        "recall": 0.7024295630869742,
+        "f1-score": 0.7971039675644367,
+        "support": 9796.0
+      },
+      "Prediabetes": {
+        "precision": 0.047105004906771344,
+        "recall": 0.13793103448275862,
+        "f1-score": 0.07022677395757132,
+        "support": 348.0
+      },
+      "Diabetes": {
+        "precision": 0.3177851339151369,
+        "recall": 0.6334733053389322,
+        "f1-score": 0.42324649298597194,
+        "support": 1667.0
+      },
+      "accuracy": 0.6760646854627043,
+      "macro avg": {
+        "precision": 0.4287215801696271,
+        "recall": 0.4912779676362217,
+        "f1-score": 0.43019241150266,
+        "support": 11811.0
+      },
+      "weighted avg": {
+        "precision": 0.810341745666724,
+        "recall": 0.6760646854627043,
+        "f1-score": 0.7229211148426105,
+        "support": 11811.0
+      }
+    },
+    "Random Forest": {
+      "Normal": {
+        "precision": 0.9139202581239917,
+        "recall": 0.8096161698652511,
+        "f1-score": 0.8586121034968063,
+        "support": 9796.0
+      },
+      "Prediabetes": {
+        "precision": 0.041666666666666664,
+        "recall": 0.014367816091954023,
+        "f1-score": 0.021367521367521368,
+        "support": 348.0
+      },
+      "Diabetes": {
+        "precision": 0.364088947892466,
+        "recall": 0.6580683863227355,
+        "f1-score": 0.4688034188034188,
+        "support": 1667.0
+      },
+      "accuracy": 0.7647955295910592,
+      "macro avg": {
+        "precision": 0.43989195756104144,
+        "recall": 0.4940174574266469,
+        "f1-score": 0.4495943478892488,
+        "support": 11811.0
+      },
+      "weighted avg": {
+        "precision": 0.8106171471272003,
+        "recall": 0.7647955295910592,
+        "f1-score": 0.7789260318716373,
+        "support": 11811.0
+      }
+    }
+  },
+  "best_classifier": "Random Forest",
+  "best_regressor": "Random Forest Regressor",
+  "selection_metric": "f1_macro (accuracy is misleading with 84% Normal)",
+  "pca": {
+    "explained_variance_ratio": [
+      0.1298,
+      0.0837,
+      0.0808,
+      0.0724,
+      0.0517,
+      0.0428,
+      0.0419,
+      0.0407,
+      0.0404,
+      0.0398,
+      0.0395,
+      0.0394,
+      0.0388,
+      0.0386,
+      0.0376,
+      0.0365,
+      0.0335,
+      0.0304,
+      0.0298,
+      0.027,
+      0.0213,
+      0.0036,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "cumulative": [
+      0.1298,
+      0.2135,
+      0.2944,
+      0.3668,
+      0.4184,
+      0.4612,
+      0.5031,
+      0.5438,
+      0.5842,
+      0.624,
+      0.6635,
+      0.7029,
+      0.7417,
+      0.7803,
+      0.8179,
+      0.8545,
+      0.8879,
+      0.9183,
+      0.9481,
+      0.9752,
+      0.9964,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "components_for_80pct": 15,
+    "pc1_top_loadings": {
+      "CardioRisk": 0.465,
+      "HighBP": 0.352,
+      "GenHlth": 0.324,
+      "HighChol": 0.298,
+      "Age": 0.292,
+      "HeartDiseaseorAttack": 0.283
+    },
+    "pc2_top_loadings": {
+      "HealthBurden": 0.44,
+      "LifestyleScore": -0.335,
+      "PhysHlth": 0.317,
+      "MentHlth": 0.312,
+      "CardioRisk": -0.301,
+      "HighChol": -0.229
+    }
+  },
+  "kmeans_selection": {
+    "k": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "inertia": [
+      455513.0,
+      431219.7,
+      414336.7,
+      395974.8,
+      385009.6,
+      371878.0,
+      355665.4
+    ],
+    "silhouette": [
+      0.1165,
+      0.1077,
+      0.0755,
+      0.0809,
+      0.0529,
+      0.0831,
+      0.094
+    ],
+    "chosen_k": 3
+  },
+  "cluster_profiles": [
+    {
+      "cluster": 0,
+      "size": 13449,
+      "share": 0.2847,
+      "class_rates": {
+        "Normal": 0.6474,
+        "Prediabetes": 0.0439,
+        "Diabetes": 0.3087
+      },
+      "label": "more high BP, more high cholesterol, older",
+      "means": {
+        "Age": 10.057,
+        "BMI": 31.291,
+        "HighBP": 0.767,
+        "HighChol": 0.737,
+        "GenHlth": 2.581,
+        "PhysActivity": 0.729,
+        "DiffWalk": 0.18,
+        "Income": 5.3,
+        "CardioRisk": 2.041
+      }
+    },
+    {
+      "cluster": 1,
+      "size": 24761,
+      "share": 0.5242,
+      "class_rates": {
+        "Normal": 0.9275,
+        "Prediabetes": 0.0208,
+        "Diabetes": 0.0516
+      },
+      "label": "less high BP, better general health, less high cholesterol",
+      "means": {
+        "Age": 7.049,
+        "BMI": 27.14,
+        "HighBP": 0.096,
+        "HighChol": 0.231,
+        "GenHlth": 1.724,
+        "PhysActivity": 0.848,
+        "DiffWalk": 0.05,
+        "Income": 5.443,
+        "CardioRisk": 0.382
+      }
+    },
+    {
+      "cluster": 2,
+      "size": 9030,
+      "share": 0.1912,
+      "class_rates": {
+        "Normal": 0.8313,
+        "Prediabetes": 0.0318,
+        "Diabetes": 0.1369
+      },
+      "label": "poorer general health, lower income",
+      "means": {
+        "Age": 7.905,
+        "BMI": 29.116,
+        "HighBP": 0.284,
+        "HighChol": 0.353,
+        "GenHlth": 2.384,
+        "PhysActivity": 0.773,
+        "DiffWalk": 0.102,
+        "Income": 4.959,
+        "CardioRisk": 0.793
+      }
+    }
+  ],
+  "hierarchical": {
+    "sample": 1500,
+    "ward_silhouette": 0.1232,
+    "average_manhattan_silhouette": 0.3131
+  },
+  "anomaly": {
+    "isolation_forest_flagged": 131,
+    "isolation_forest_rate": 0.0111,
+    "lof_flagged_in_sample": 80,
+    "lof_sample": 8000,
+    "zscore_flagged": 862,
+    "iso_and_z_overlap": 56,
+    "anomaly_vs_normal_means": {
+      "BMI": [
+        34.5,
+        28.66
+      ],
+      "Age": [
+        10.37,
+        8.03
+      ],
+      "GenHlth": [
+        3.56,
+        2.07
+      ],
+      "PhysHlth": [
+        14.53,
+        2.93
+      ],
+      "MentHlth": [
+        12.52,
+        3.3
+      ],
+      "CardioRisk": [
+        2.5,
+        0.93
+      ]
+    },
+    "diabetes_rate_in_anomalies": 0.4504
+  },
+  "plots": [
+    {
+      "file": "eda_class_distribution.png",
+      "title": "Class distribution",
+      "group": "EDA"
+    },
+    {
+      "file": "eda_bmi_by_class.png",
+      "title": "BMI distribution by class",
+      "group": "EDA"
+    },
+    {
+      "file": "eda_prob_by_age.png",
+      "title": "Probability of class by age",
+      "group": "EDA"
+    },
+    {
+      "file": "eda_corr_heatmap.png",
+      "title": "Correlation heatmap",
+      "group": "EDA"
+    },
+    {
+      "file": "eda_boxplots_outliers.png",
+      "title": "Outlier boxplots",
+      "group": "EDA"
+    },
+    {
+      "file": "eda_prob_by_genhlth.png",
+      "title": "Probability by general health",
+      "group": "EDA"
+    },
+    {
+      "file": "reg_linear_score_by_class.png",
+      "title": "Linear regression risk score",
+      "group": "Models"
+    },
+    {
+      "file": "cm_logistic_regression.png",
+      "title": "Confusion matrix - Logistic Regression",
+      "group": "Models"
+    },
+    {
+      "file": "cm_svm_(linear).png",
+      "title": "Confusion matrix - SVM (linear)",
+      "group": "Models"
+    },
+    {
+      "file": "knn_k_selection.png",
+      "title": "KNN K selection",
+      "group": "Models"
+    },
+    {
+      "file": "cm_knn_(k=5).png",
+      "title": "Confusion matrix - KNN (k=5)",
+      "group": "Models"
+    },
+    {
+      "file": "cm_naive_bayes.png",
+      "title": "Confusion matrix - Naive Bayes",
+      "group": "Models"
+    },
+    {
+      "file": "dt_depth_curve.png",
+      "title": "Decision tree depth curve",
+      "group": "Models"
+    },
+    {
+      "file": "cm_decision_tree_(d=3).png",
+      "title": "Confusion matrix - Decision Tree (d=3)",
+      "group": "Models"
+    },
+    {
+      "file": "dt_tree_depth3.png",
+      "title": "Decision tree visual (depth 3)",
+      "group": "Models"
+    },
+    {
+      "file": "cm_random_forest.png",
+      "title": "Confusion matrix - Random Forest",
+      "group": "Models"
+    },
+    {
+      "file": "rf_feature_importance.png",
+      "title": "Random forest feature importance",
+      "group": "Models"
+    },
+    {
+      "file": "model_comparison.png",
+      "title": "Model comparison",
+      "group": "Models"
+    },
+    {
+      "file": "pca_explained_variance.png",
+      "title": "PCA explained variance",
+      "group": "Unsupervised"
+    },
+    {
+      "file": "pca_scatter_2d.png",
+      "title": "PCA 2D scatter",
+      "group": "Unsupervised"
+    },
+    {
+      "file": "kmeans_elbow_silhouette.png",
+      "title": "K-Means elbow + silhouette",
+      "group": "Unsupervised"
+    },
+    {
+      "file": "kmeans_cluster_profiles.png",
+      "title": "K-Means cluster profiles",
+      "group": "Unsupervised"
+    },
+    {
+      "file": "hier_dendrogram.png",
+      "title": "Hierarchical dendrogram",
+      "group": "Unsupervised"
+    },
+    {
+      "file": "anomaly_pca.png",
+      "title": "Anomaly detection on PCA map",
+      "group": "Unsupervised"
+    }
+  ],
+  "generated_at": "2026-12-19 23:47:00"
+}

@@ -1,0 +1,105 @@
+{
+  "features": [
+    "HighBP",
+    "HighChol",
+    "CholCheck",
+    "BMI",
+    "Smoker",
+    "Stroke",
+    "HeartDiseaseorAttack",
+    "PhysActivity",
+    "Fruits",
+    "Veggies",
+    "HvyAlcoholConsump",
+    "AnyHealthcare",
+    "NoDocbcCost",
+    "GenHlth",
+    "MentHlth",
+    "PhysHlth",
+    "DiffWalk",
+    "Sex",
+    "Age",
+    "Education",
+    "Income",
+    "BMI_cat",
+    "CardioRisk",
+    "LifestyleScore",
+    "HealthBurden"
+  ],
+  "class_names": [
+    "Normal",
+    "Prediabetes",
+    "Diabetes"
+  ],
+  "best_classifier": "Random Forest",
+  "best_regressor": "Random Forest Regressor",
+  "cluster_profiles": [
+    {
+      "cluster": 0,
+      "size": 13449,
+      "share": 0.2847,
+      "class_rates": {
+        "Normal": 0.6474,
+        "Prediabetes": 0.0439,
+        "Diabetes": 0.3087
+      },
+      "label": "more high BP, more high cholesterol, older",
+      "means": {
+        "Age": 10.057,
+        "BMI": 31.291,
+        "HighBP": 0.767,
+        "HighChol": 0.737,
+        "GenHlth": 2.581,
+        "PhysActivity": 0.729,
+        "DiffWalk": 0.18,
+        "Income": 5.3,
+        "CardioRisk": 2.041
+      }
+    },
+    {
+      "cluster": 1,
+      "size": 24761,
+      "share": 0.5242,
+      "class_rates": {
+        "Normal": 0.9275,
+        "Prediabetes": 0.0208,
+        "Diabetes": 0.0516
+      },
+      "label": "less high BP, better general health, less high cholesterol",
+      "means": {
+        "Age": 7.049,
+        "BMI": 27.14,
+        "HighBP": 0.096,
+        "HighChol": 0.231,
+        "GenHlth": 1.724,
+        "PhysActivity": 0.848,
+        "DiffWalk": 0.05,
+        "Income": 5.443,
+        "CardioRisk": 0.382
+      }
+    },
+    {
+      "cluster": 2,
+      "size": 9030,
+      "share": 0.1912,
+      "class_rates": {
+        "Normal": 0.8313,
+        "Prediabetes": 0.0318,
+        "Diabetes": 0.1369
+      },
+      "label": "poorer general health, lower income",
+      "means": {
+        "Age": 7.905,
+        "BMI": 29.116,
+        "HighBP": 0.284,
+        "HighChol": 0.353,
+        "GenHlth": 2.384,
+        "PhysActivity": 0.773,
+        "DiffWalk": 0.102,
+        "Income": 4.959,
+        "CardioRisk": 0.793
+      }
+    }
+  ],
+  "data_source": "synthetic_demo"
+}
